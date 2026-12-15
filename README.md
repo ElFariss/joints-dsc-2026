@@ -1,5 +1,9 @@
 # Tembok Ratapan Solo — JOINTS 2026 Movie-Ticket Forecasting
 
+<p align="center">
+  <img src="assets/pipeline-overview.gif" alt="JOINTS 2026 Movie-Ticket Forecasting Pipeline Overview" width="100%">
+</p>
+
 ## Achievement
 
 <p align="center">
